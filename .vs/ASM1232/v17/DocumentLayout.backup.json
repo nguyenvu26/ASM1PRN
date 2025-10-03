@@ -1,0 +1,455 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\A.PE\\ASM1232\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\services\\productapicilent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\services\\productapicilent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\asm1232.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\asm1232.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\models\\asm1context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\models\\asm1context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\asmfe.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\asmfe.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\asmfe.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\asmfe.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\dto\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\dto\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\dto\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\dto\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\update.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\update.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|d:\\a.pe\\asm1232\\asmfe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FCCB2AE5-D760-4B1B-B86D-592743A8E76D}|ASMFE\\ASMFE.csproj|solutionrelative:asmfe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|d:\\a.pe\\asm1232\\asm1232\\asm1232.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4986422A-79BA-4905-841C-87DD0F6F1B8E}|ASM1232\\ASM1232.csproj|solutionrelative:asm1232\\asm1232.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Delete.cshtml.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Delete.cshtml.cs",
+              "RelativeToolTip": "ASMFE\\Pages\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:02:46.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Delete.cshtml",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Delete.cshtml",
+              "RelativeToolTip": "ASMFE\\Pages\\Delete.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T17:02:36.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Asm1Context.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\Models\\Asm1Context.cs",
+              "RelativeDocumentMoniker": "ASM1232\\Models\\Asm1Context.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\Models\\Asm1Context.cs",
+              "RelativeToolTip": "ASM1232\\Models\\Asm1Context.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:19:27.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\Program.cs",
+              "RelativeDocumentMoniker": "ASM1232\\Program.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\Program.cs",
+              "RelativeToolTip": "ASM1232\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:08:39.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "ASMFE\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:53:24.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ASMFE\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAAB4BAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:45:28.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ASMFE.csproj",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\ASMFE.csproj",
+              "RelativeDocumentMoniker": "ASMFE\\ASMFE.csproj",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\ASMFE.csproj",
+              "RelativeToolTip": "ASMFE\\ASMFE.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T15:31:44.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Detail.cshtml.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Detail.cshtml.cs",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Detail.cshtml.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Detail.cshtml.cs",
+              "RelativeToolTip": "ASMFE\\Pages\\Detail.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:13:38.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductApiCilent.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Services\\ProductApiCilent.cs",
+              "RelativeDocumentMoniker": "ASMFE\\Services\\ProductApiCilent.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Services\\ProductApiCilent.cs",
+              "RelativeToolTip": "ASMFE\\Services\\ProductApiCilent.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwCkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:48:02.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ASM1232\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ASM1232\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:19:47.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ASM1232.http",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\ASM1232.http",
+              "RelativeDocumentMoniker": "ASM1232\\ASM1232.http",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\ASM1232.http",
+              "RelativeToolTip": "ASM1232\\ASM1232.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-03T16:40:09.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Program.cs",
+              "RelativeDocumentMoniker": "ASMFE\\Program.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Program.cs",
+              "RelativeToolTip": "ASMFE\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:45:20.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ASM1232\\Models\\Product.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\Models\\Product.cs",
+              "RelativeToolTip": "ASM1232\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:30:43.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ASMFE",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\ASMFE.csproj",
+              "RelativeDocumentMoniker": "ASMFE\\ASMFE.csproj",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\ASMFE.csproj",
+              "RelativeToolTip": "ASMFE\\ASMFE.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T16:27:26.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductCreateDTO.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\DTO\\ProductCreateDTO.cs",
+              "RelativeDocumentMoniker": "ASM1232\\DTO\\ProductCreateDTO.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\DTO\\ProductCreateDTO.cs",
+              "RelativeToolTip": "ASM1232\\DTO\\ProductCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T16:56:50.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductUpdateDto.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\DTO\\ProductUpdateDto.cs",
+              "RelativeDocumentMoniker": "ASM1232\\DTO\\ProductUpdateDto.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\DTO\\ProductUpdateDto.cs",
+              "RelativeToolTip": "ASM1232\\DTO\\ProductUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:03:35.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Detail.cshtml",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Detail.cshtml",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Detail.cshtml",
+              "RelativeToolTip": "ASMFE\\Pages\\Detail.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T16:10:34.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Update.cshtml",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Update.cshtml",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Update.cshtml",
+              "RelativeToolTip": "ASMFE\\Pages\\Update.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAG4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T17:16:22.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Create.cshtml",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Create.cshtml",
+              "RelativeToolTip": "ASMFE\\Pages\\Create.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAwwGMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:56:05.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Update.cshtml.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Update.cshtml.cs",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Update.cshtml.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Update.cshtml.cs",
+              "RelativeToolTip": "ASMFE\\Pages\\Update.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:16:42.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Create.cshtml.cs",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Create.cshtml.cs",
+              "RelativeToolTip": "ASMFE\\Pages\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:56:31.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ASMFE\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T17:12:13.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ASMFE\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ASMFE\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T17:12:12.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASMFE\\appsettings.json",
+              "RelativeDocumentMoniker": "ASMFE\\appsettings.json",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASMFE\\appsettings.json",
+              "RelativeToolTip": "ASMFE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T15:58:11.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ASM1232.csproj",
+              "DocumentMoniker": "D:\\A.PE\\ASM1232\\ASM1232\\ASM1232.csproj",
+              "RelativeDocumentMoniker": "ASM1232\\ASM1232.csproj",
+              "ToolTip": "D:\\A.PE\\ASM1232\\ASM1232\\ASM1232.csproj",
+              "RelativeToolTip": "ASM1232\\ASM1232.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T16:56:21.733Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

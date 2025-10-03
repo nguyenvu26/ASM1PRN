@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ASM1232\\ASM1232.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ASMFE\\ASMFE.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

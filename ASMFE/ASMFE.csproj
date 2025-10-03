@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<!-- Giữ reference để xài Model/DTO, nhưng chặn copy appsettings -->
+	<ItemGroup>
+		<ProjectReference Include="..\ASM1232\ASM1232.csproj" ExcludeAssets="contentFiles" />
+	</ItemGroup>
+
+	<!-- Chặn tuyệt đối khi publish -->
+	<ItemGroup>
+		<None Update="..\ASM1232\appsettings.json">
+			<CopyToPublishDirectory>Never</CopyToPublishDirectory>
+		</None>
+		<None Update="..\ASM1232\appsettings.Development.json">
+			<CopyToPublishDirectory>Never</CopyToPublishDirectory>
+		</None>
+	</ItemGroup>
+
+</Project>
